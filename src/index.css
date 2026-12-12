@@ -1,0 +1,46 @@
+
+body{
+  background-color: black;
+  color: white;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow',Arial, sans-serif;
+
+}
+.food-box{
+  height:300px;
+  width:350px;
+  background-color: red;
+  margin: 15px;
+  padding: 10px;
+  display: inline-block;
+}
+img{
+  height: 200px;
+  width:100%;
+  object-fit: cover;
+  
+}
+
+
+header{
+  height: 40px;
+  width: 100%;
+  background-color:yellow;
+  margin-left:9%;
+  border-radius:50px;
+
+}
+ul{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+  list-style-type: none;
+  font-weight: bold;
+  font-family: 'Courier New', Courier, monospace;
+}
+a{
+  text-decoration: none;
+  color: black;
+  
+}
