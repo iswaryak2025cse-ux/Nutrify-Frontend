@@ -6,7 +6,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import axios from "axios";
 import "./Register.css";
 
-const API = "https://testatlas-xu1i.onrender.com";
+const API = "https://testatlas-xu1.onrender.com";
 
 const schema = z.object({
   name: z.string().min(3, "Name must contain at least 3 characters"),
