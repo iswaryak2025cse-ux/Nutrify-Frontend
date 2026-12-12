@@ -1,23 +1,29 @@
 
+
 import React from "react";
 import "./Navbar.css";
 
 function Navbar({ setPage }) {
   return (
-    <nav className="main-navbar">
+    <nav className="nutrify-navbar">
+      <div className="nav-logo" onClick={() => setPage("Home")}>
+        <span>✦</span> Nutrify
+      </div>
 
-      <h2 className="navbar-logo">
-        <span>N+</span> Nutrify
-      </h2>
-
-      <div className="navbar-links">
+      <div className="nav-links">
         <button onClick={() => setPage("Home")}>Home</button>
         <button onClick={() => setPage("Foods")}>Foods</button>
         <button onClick={() => setPage("Track")}>Track</button>
-        <button onClick={() => setPage("Login")}>Login</button>
-        <button onClick={() => setPage("Register")}>Register</button>
       </div>
 
+      <div className="nav-auth">
+        <button className="nav-login" onClick={() => setPage("Login")}>
+          Login
+        </button>
+        <button className="nav-register" onClick={() => setPage("Register")}>
+          Register
+        </button>
+      </div>
     </nav>
   );
 }
