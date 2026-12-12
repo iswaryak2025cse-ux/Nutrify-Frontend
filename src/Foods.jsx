@@ -12,7 +12,7 @@ function Foods() {
   async function getFoods() {
     try {
       const response = await axios.get(
-        "http://localhost:3000/foods"
+       "https://testatlas-xu1.onrender.com/foods"
       );
 
       const data = Array.isArray(response.data)
