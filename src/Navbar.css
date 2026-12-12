@@ -1,1 +1,79 @@
 
+
+.nutrify-navbar {
+  min-height: 75px;
+  padding: 12px 7%;
+  background: #091811;
+  border-bottom: 1px solid #244432;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-logo {
+  color: #72e49a;
+  font-size: 27px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nav-logo span {
+  color: #b0ffc6;
+}
+
+.nav-links,
+.nav-auth {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-links button,
+.nav-login,
+.nav-register {
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 11px 17px;
+  border-radius: 9px;
+  transition: 0.3s;
+}
+
+.nav-links button,
+.nav-login {
+  background: transparent;
+  color: #d9e8dd;
+}
+
+.nav-links button:hover,
+.nav-login:hover {
+  color: #72e49a;
+  background: #173324;
+}
+
+.nav-register {
+  background: #65d98b;
+  color: #092013;
+  font-weight: bold;
+}
+
+.nav-register:hover {
+  background: #8af0a9;
+}
+
+@media (max-width: 650px) {
+  .nutrify-navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links,
+  .nav-auth {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
