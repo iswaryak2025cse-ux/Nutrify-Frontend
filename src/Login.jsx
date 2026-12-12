@@ -6,7 +6,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import axios from "axios";
 import "./Login.css";
 
-const API = "https://testatlas-xu1i.onrender.com";
+const API = "https://testatlas-xu1.onrender.com";
 
 const schema = z.object({
   email: z.string().email("Enter a valid email"),
