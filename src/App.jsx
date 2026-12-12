@@ -1,4 +1,5 @@
 
+
 import React, { useState } from "react";
 
 import Navbar from "./Navbar";
@@ -12,20 +13,17 @@ function App() {
   const [page, setPage] = useState("Home");
 
   return (
-    <>
+    <div className="app">
       <Navbar setPage={setPage} />
 
       {page === "Home" && <Home setPage={setPage} />}
-
       {page === "Foods" && <Foods />}
-
       {page === "Track" && <Track />}
-
       {page === "Login" && <Login />}
-
       {page === "Register" && <Register />}
-    </>
+    </div>
   );
 }
 
 export default App;
+
