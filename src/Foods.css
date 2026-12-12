@@ -1,1 +1,276 @@
 
+
+.foods-page {
+  min-height: 100vh;
+  background: #07130f;
+  color: #f4f8f5;
+  padding-bottom: 70px;
+  font-family: Arial, sans-serif;
+}
+
+.foods-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 75px 8%;
+  background: linear-gradient(120deg, #102c20, #07130f);
+}
+
+.foods-hero-content {
+  flex: 1;
+}
+
+.foods-tag {
+  color: #8ce4a9;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.foods-hero h1 {
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.foods-hero h1 span {
+  color: #62d98a;
+}
+
+.foods-hero p {
+  color: #b3c5b9;
+  line-height: 1.8;
+  max-width: 470px;
+  font-size: 16px;
+}
+
+.foods-count {
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  gap: 5px;
+}
+
+.foods-count strong {
+  color: #75e69a;
+  font-size: 30px;
+}
+
+.foods-count span {
+  color: #a9b9ae;
+  font-size: 13px;
+}
+
+.foods-hero-image {
+  flex: 1;
+  max-width: 440px;
+}
+
+.foods-hero-image img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px #0008;
+}
+
+.foods-section {
+  padding: 65px 8%;
+}
+
+.foods-heading h2 {
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+.foods-heading p {
+  color: #a8b9ae;
+}
+
+.food-controls {
+  display: flex;
+  gap: 15px;
+  margin: 35px 0;
+}
+
+.food-search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #14251d;
+  border: 1px solid #294a37;
+  border-radius: 12px;
+  padding: 0 18px;
+}
+
+.food-search span {
+  color: #79e49a;
+  font-size: 25px;
+}
+
+.food-search input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 16px 0;
+  font-size: 14px;
+}
+
+.food-search input::placeholder {
+  color: #8b9d91;
+}
+
+.food-controls select {
+  background: #14251d;
+  color: white;
+  border: 1px solid #294a37;
+  border-radius: 12px;
+  padding: 0 20px;
+  outline: none;
+  cursor: pointer;
+}
+
+.food-controls select option {
+  background: #14251d;
+}
+
+.foods-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.food-card {
+  background: #102119;
+  border: 1px solid #203c2c;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-7px);
+  border-color: #65d98b;
+  box-shadow: 0 15px 35px #0005;
+}
+
+.food-image {
+  height: 210px;
+  position: relative;
+  overflow: hidden;
+}
+
+.food-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.food-card:hover .food-image img {
+  transform: scale(1.06);
+}
+
+.food-category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #0c2b1b;
+  color: #8ce4a9;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.food-info {
+  padding: 20px;
+}
+
+.food-info h3 {
+  font-size: 21px;
+  margin: 0 0 8px;
+  color: #f3fff5;
+}
+
+.food-serving {
+  color: #9db2a3;
+  font-size: 13px;
+}
+
+.food-nutrition {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #294333;
+  margin-top: 18px;
+  padding-top: 17px;
+  gap: 8px;
+}
+
+.food-nutrition div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.food-nutrition strong {
+  color: #79e49a;
+  font-size: 17px;
+}
+
+.food-nutrition span {
+  color: #9db2a3;
+  font-size: 11px;
+}
+
+.foods-message {
+  text-align: center;
+  padding: 60px 20px;
+  color: #a9b9ae;
+}
+
+.foods-message h3 {
+  color: #8ce4a9;
+}
+
+@media (max-width: 850px) {
+  .foods-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .foods-hero-image {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .foods-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .foods-hero,
+  .foods-section {
+    padding: 40px 5%;
+  }
+
+  .food-controls {
+    flex-direction: column;
+  }
+
+  .food-controls select {
+    padding: 15px;
+  }
+
+  .foods-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .foods-heading h2 {
+    font-size: 27px;
+  }
+}
