@@ -1,7 +1,10 @@
 
+
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import "./Track.css";
+
+const API = "https://testatlas-xu1.onrender.com";
 
 function Track() {
   const [foods, setFoods] = useState([]);
@@ -19,10 +22,13 @@ function Track() {
   // Get all foods
   const getFoods = async () => {
     try {
-      const response = await axios.get(
-        "http://localhost:3000/foods"
-      );
-      setFoods(response.data);
+      const response = await axios.get(`${API}/foods`);
+
+      const data = Array.isArray(response.data)
+        ? response.data
+        : response.data.foods || [];
+
+      setFoods(data);
     } catch (error) {
       console.log("Food Error:", error);
     }
@@ -37,12 +43,13 @@ function Track() {
         atob(token.split(".")[1])
       );
 
-      const email = typeof decoded === "string"
-        ? decoded
-        : decoded.email;
+      const email =
+        typeof decoded === "string"
+          ? decoded
+          : decoded.email;
 
       const usersResponse = await axios.get(
-        "http://localhost:3000/users",
+        `${API}/users`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -57,7 +64,7 @@ function Track() {
       if (!currentUser) return;
 
       const response = await axios.get(
-        `http://localhost:3000/mytrack/${currentUser._id}`,
+        `${API}/mytrack/${currentUser._id}`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -90,7 +97,7 @@ function Track() {
 
     try {
       const response = await axios.post(
-        "http://localhost:3000/addfoodTrack",
+        `${API}/addfoodTrack`,
         {
           foodId,
           quantity: Number(quantity),
@@ -185,8 +192,6 @@ function Track() {
         )}
 
       </div>
-
-      {/* Saved Food Details */}
 
       <div className="saved-tracks">
 
