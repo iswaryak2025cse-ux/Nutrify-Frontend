@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-     "start": "npm run build && vite preview --host 0.0.0.0 --port $PORT",
+    "start": "npm run build && vite preview --host 0.0.0.0 --port $PORT",
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
@@ -14,7 +14,10 @@
     "axios": "^1.22.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7"
+    "react-router-dom": "^7.18.7",
+    "react-hook-form": "^7.62.0",
+    "zod": "^4.1.0",
+    "@hookform/resolvers": "^5.2.0"
   },
   "devDependencies": {
     "@types/react": "^19.3.0",
